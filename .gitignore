@@ -1,0 +1,7 @@
+node_modules/
+dist-viz/
+coverage/
+*.log
+.DS_Store
+# Fichiers d'outillage personnels, hors rendu
+.skills/
