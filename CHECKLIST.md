@@ -10,8 +10,7 @@ Extraite de [Sujet.md](Sujet.md). Un point n'est coché que lorsqu'un fichier du
 | [x] Analyse de performance écrite (rapport) | « analyser la performance », « comparer » | [docs/RAPPORT.md](docs/RAPPORT.md) |
 | [x] Format du rendu | Non précisé : dépôt Git avec code, tests, README, rapport Markdown | [README.md](README.md), [docs/ANALYSE_SUJET.md](docs/ANALYSE_SUJET.md) § 5 |
 | [x] Langage imposé | Non précisé : TypeScript retenu et justifié | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) § 1 |
-| [ ] Date de rendu | Non précisée par le sujet | Marqueur `[À COMPLÉTER]` dans [README.md](README.md) et [docs/RAPPORT.md](docs/RAPPORT.md) |
-| [x] Barème | Non fourni : barème déduit | [docs/ANALYSE_SUJET.md](docs/ANALYSE_SUJET.md) § 3 |
+
 
 ## Fonctionnalités
 

@@ -2,13 +2,6 @@
 
 Implémentation et comparaison de sept structures de partitionnement spatial dans un monde 2D : force brute, grille uniforme, spatial hashing, quadtree lâche, kd-tree, BVH dynamique et Sweep and Prune. Chaque structure sait trouver les objets d'une zone (rectangle ou cercle), les k plus proches voisins d'un point, toutes les paires en collision, et se mettre à jour quand les objets bougent.
 
-| | |
-|---|---|
-| Auteur(s) | [À COMPLÉTER : nom et prénom de chaque membre du groupe] |
-| Formation | M2 Architecture et Développement Logiciel, [À COMPLÉTER : promotion et groupe] |
-| Module | Algorithmie comparative, [À COMPLÉTER : nom de l'enseignant] |
-| Date de rendu | [À COMPLÉTER : date de rendu] |
-
 ![Les six structures sur une même scène](docs/figures/structures.svg)
 
 ## Livrables
@@ -17,8 +10,6 @@ Implémentation et comparaison de sept structures de partitionnement spatial dan
 |---|---|
 | [docs/RAPPORT.md](docs/RAPPORT.md) | Rapport d'analyse : protocole, mesures, confrontation à la théorie, recommandations par type de jeu |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Choix techniques, structures de données, complexités, organisation du code |
-| [docs/ANALYSE_SUJET.md](docs/ANALYSE_SUJET.md) | Analyse du sujet, barème déduit, interprétations retenues |
-| [CHECKLIST.md](CHECKLIST.md) | Exigences du sujet et fichier qui répond à chacune |
 | [results/summary.md](results/summary.md) | Tableaux chiffrés générés à partir des mesures |
 | [results/](results/) | Mesures brutes (JSON, CSV) |
 
